@@ -1,0 +1,19 @@
+{
+  "version": "v1",
+  "trained": "2026-12-04",
+  "python": "3.13.17",
+  "torch": "2.15.0+cpu",
+  "scikit-learn": "1.9.1",
+  "train_flights": 1806,
+  "val_flights": 177,
+  "test_auc": {
+    "fail": {
+      "convex": 0.91,
+      "trees": 0.857
+    },
+    "loss": {
+      "convex": 0.889,
+      "trees": 0.884
+    }
+  }
+}

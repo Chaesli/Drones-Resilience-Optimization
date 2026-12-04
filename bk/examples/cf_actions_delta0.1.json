@@ -1,0 +1,2150 @@
+[
+ {
+  "id": "S481",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.003437464456533415,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.562,
+   "p_fail": 0.0259,
+   "p_loss": 0.0111,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0457
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.291,
+    "p_fail": 0.1512,
+    "p_loss": 0.0598,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.274
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.895,
+    "p_fail": 0.0334,
+    "p_loss": 0.0146,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0486
+   }
+  },
+  "compute_s": 20.25
+ },
+ {
+  "id": "S482",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0039175516877801315,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.16,
+    0.42,
+    0.42
+   ],
+   "weights_M1_M6": [
+    2.625,
+    1.0,
+    1.0,
+    2.625,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.941,
+   "p_fail": 0.0974,
+   "p_loss": 0.1419,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.03
+  },
+  "trust_region_binding": false,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.457,
+    "p_fail": 0.1437,
+    "p_loss": 0.1715,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.2694
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.993,
+    "p_fail": 0.0961,
+    "p_loss": 0.1401,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0278
+   }
+  },
+  "compute_s": 15.11
+ },
+ {
+  "id": "S483",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.005055414019016073,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.527,
+   "p_fail": 0.0032,
+   "p_loss": 0.0036,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0025
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.216,
+    "p_fail": 0.0239,
+    "p_loss": 0.0193,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0187
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.853,
+    "p_fail": 0.0047,
+    "p_loss": 0.0047,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0026
+   }
+  },
+  "compute_s": 16.31
+ },
+ {
+  "id": "S484",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0032109142878578214,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.468,
+   "p_fail": 0.0296,
+   "p_loss": 0.0564,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.2216
+  },
+  "trust_region_binding": true,
+  "trees_disagree": true,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.094,
+    "p_fail": 0.0639,
+    "p_loss": 0.1049,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.245
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.781,
+    "p_fail": 0.0299,
+    "p_loss": 0.058,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.2216
+   }
+  },
+  "compute_s": 13.79
+ },
+ {
+  "id": "S485",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0030504220619227314,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.611,
+   "p_fail": 0.0762,
+   "p_loss": 0.0862,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0043
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.397,
+    "p_fail": 0.1395,
+    "p_loss": 0.1268,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0074
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.955,
+    "p_fail": 0.0741,
+    "p_loss": 0.082,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0041
+   }
+  },
+  "compute_s": 14.53
+ },
+ {
+  "id": "S486",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.005187366772767064,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.57,
+   "p_fail": 0.0061,
+   "p_loss": 0.0009,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0174
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.324,
+    "p_fail": 0.1203,
+    "p_loss": 0.02,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.1176
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.907,
+    "p_fail": 0.0099,
+    "p_loss": 0.0013,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0165
+   }
+  },
+  "compute_s": 15.35
+ },
+ {
+  "id": "S487",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.007178378184203494,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.565,
+   "p_fail": 0.0243,
+   "p_loss": 0.0138,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.098
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.313,
+    "p_fail": 0.086,
+    "p_loss": 0.0441,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.699
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.902,
+    "p_fail": 0.0286,
+    "p_loss": 0.0156,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0934
+   }
+  },
+  "compute_s": 13.46
+ },
+ {
+  "id": "S488",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.004089740185826783,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.59,
+   "p_fail": 0.0037,
+   "p_loss": 0.0141,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0113
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.35,
+    "p_fail": 0.0271,
+    "p_loss": 0.0743,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0652
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.93,
+    "p_fail": 0.0051,
+    "p_loss": 0.0178,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.011
+   }
+  },
+  "compute_s": 16.4
+ },
+ {
+  "id": "S489",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0034567991343670943,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.51,
+   "p_fail": 0.003,
+   "p_loss": 0.0033,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0047
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.18,
+    "p_fail": 0.0142,
+    "p_loss": 0.012,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0215
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.832,
+    "p_fail": 0.0036,
+    "p_loss": 0.0037,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0044
+   }
+  },
+  "compute_s": 14.16
+ },
+ {
+  "id": "S490",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.004861071791143125,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.571,
+   "p_fail": 0.0035,
+   "p_loss": 0.0034,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0048
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.317,
+    "p_fail": 0.0265,
+    "p_loss": 0.019,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0329
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.908,
+    "p_fail": 0.005,
+    "p_loss": 0.0041,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0046
+   }
+  },
+  "compute_s": 14.45
+ },
+ {
+  "id": "S491",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.003424215066676384,
+  "decision": "divert",
+  "reason": "no allocation inside the motor limits and the trust region has P(fail) <= 0.1",
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.185,
+    "p_fail": 0.3278,
+    "p_loss": 0.09,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.7722
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.834,
+    "p_fail": 0.1375,
+    "p_loss": 0.0426,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.3282
+   }
+  },
+  "compute_s": 13.69
+ },
+ {
+  "id": "S492",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.003590242315624659,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.649,
+   "p_fail": 0.0692,
+   "p_loss": 0.057,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0208
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.472,
+    "p_fail": 0.0705,
+    "p_loss": 0.0614,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.1231
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 3.001,
+    "p_fail": 0.0575,
+    "p_loss": 0.0497,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0155
+   }
+  },
+  "compute_s": 15.52
+ },
+ {
+  "id": "S493",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.003477799600619576,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.696,
+   "p_fail": 0.0067,
+   "p_loss": 0.0081,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0116
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.57,
+    "p_fail": 0.066,
+    "p_loss": 0.0507,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0948
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 3.058,
+    "p_fail": 0.0091,
+    "p_loss": 0.0106,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0089
+   }
+  },
+  "compute_s": 17.31
+ },
+ {
+  "id": "S494",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0026122548374137434,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.652,
+   "p_fail": 0.0869,
+   "p_loss": 0.0343,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0179
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.482,
+    "p_fail": 0.1112,
+    "p_loss": 0.0464,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.1016
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 3.006,
+    "p_fail": 0.0789,
+    "p_loss": 0.0322,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0128
+   }
+  },
+  "compute_s": 14.43
+ },
+ {
+  "id": "S495",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0028943490713875548,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.56,
+   "p_fail": 0.0576,
+   "p_loss": 0.0416,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0046
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.287,
+    "p_fail": 0.1074,
+    "p_loss": 0.0715,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0073
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.893,
+    "p_fail": 0.0575,
+    "p_loss": 0.0416,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0042
+   }
+  },
+  "compute_s": 12.88
+ },
+ {
+  "id": "S496",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.006834104994694718,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.694,
+   "p_fail": 0.0104,
+   "p_loss": 0.018,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0054
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.584,
+    "p_fail": 0.0775,
+    "p_loss": 0.0753,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0697
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 3.06,
+    "p_fail": 0.0134,
+    "p_loss": 0.0213,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0043
+   }
+  },
+  "compute_s": 14.41
+ },
+ {
+  "id": "S497",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.005198327625222452,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.632,
+   "p_fail": 0.0443,
+   "p_loss": 0.0421,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0176
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.436,
+    "p_fail": 0.1204,
+    "p_loss": 0.0889,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.2102
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.98,
+    "p_fail": 0.0479,
+    "p_loss": 0.0419,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0182
+   }
+  },
+  "compute_s": 15.44
+ },
+ {
+  "id": "S498",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.00302829821662431,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.557,
+   "p_fail": 0.0384,
+   "p_loss": 0.0317,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.157
+  },
+  "trust_region_binding": true,
+  "trees_disagree": true,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.284,
+    "p_fail": 0.0498,
+    "p_loss": 0.0283,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.2447
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.889,
+    "p_fail": 0.0334,
+    "p_loss": 0.0267,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.1501
+   }
+  },
+  "compute_s": 17.55
+ },
+ {
+  "id": "S499",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.00669111938831278,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.57,
+   "p_fail": 0.0072,
+   "p_loss": 0.0093,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0047
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.329,
+    "p_fail": 0.0595,
+    "p_loss": 0.0702,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0117
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.909,
+    "p_fail": 0.0097,
+    "p_loss": 0.012,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0047
+   }
+  },
+  "compute_s": 13.17
+ },
+ {
+  "id": "S500",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0041216384683964245,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.521,
+   "p_fail": 0.018,
+   "p_loss": 0.0156,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0017
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.201,
+    "p_fail": 0.0659,
+    "p_loss": 0.0468,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0078
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.845,
+    "p_fail": 0.0227,
+    "p_loss": 0.0174,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0016
+   }
+  },
+  "compute_s": 13.3
+ },
+ {
+  "id": "S501",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.005699015207126135,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.568,
+   "p_fail": 0.0241,
+   "p_loss": 0.0507,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0208
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.306,
+    "p_fail": 0.0972,
+    "p_loss": 0.1657,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.2254
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.904,
+    "p_fail": 0.028,
+    "p_loss": 0.056,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0191
+   }
+  },
+  "compute_s": 14.24
+ },
+ {
+  "id": "S502",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0038037772285222735,
+  "decision": "divert",
+  "reason": "no allocation inside the motor limits and the trust region has P(fail) <= 0.1",
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.502,
+    "p_fail": 0.302,
+    "p_loss": 0.1858,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.9086
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 3.018,
+    "p_fail": 0.1863,
+    "p_loss": 0.1848,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.5818
+   }
+  },
+  "compute_s": 16.27
+ },
+ {
+  "id": "S503",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.003999448416827736,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.638,
+   "p_fail": 0.0274,
+   "p_loss": 0.0151,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0106
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.449,
+    "p_fail": 0.0839,
+    "p_loss": 0.0412,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.058
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.988,
+    "p_fail": 0.0316,
+    "p_loss": 0.0162,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0092
+   }
+  },
+  "compute_s": 15.66
+ },
+ {
+  "id": "S504",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0036279103948186372,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.567,
+   "p_fail": 0.0329,
+   "p_loss": 0.0738,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0402
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.299,
+    "p_fail": 0.0768,
+    "p_loss": 0.135,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.1043
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.901,
+    "p_fail": 0.0332,
+    "p_loss": 0.0756,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0389
+   }
+  },
+  "compute_s": 17.67
+ },
+ {
+  "id": "S505",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.006951380305497193,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.519,
+   "p_fail": 0.0064,
+   "p_loss": 0.012,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0018
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.211,
+    "p_fail": 0.0373,
+    "p_loss": 0.0698,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0056
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.844,
+    "p_fail": 0.0083,
+    "p_loss": 0.0153,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0019
+   }
+  },
+  "compute_s": 14.48
+ },
+ {
+  "id": "S506",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0029535884225462697,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.619,
+   "p_fail": 0.061,
+   "p_loss": 0.0213,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.2905
+  },
+  "trust_region_binding": true,
+  "trees_disagree": true,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.411,
+    "p_fail": 0.1148,
+    "p_loss": 0.0286,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.7567
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.965,
+    "p_fail": 0.0621,
+    "p_loss": 0.0198,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.2717
+   }
+  },
+  "compute_s": 15.45
+ },
+ {
+  "id": "S507",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.004135072461804082,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.473,
+   "p_fail": 0.0517,
+   "p_loss": 0.013,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.4639
+  },
+  "trust_region_binding": true,
+  "trees_disagree": true,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.103,
+    "p_fail": 0.1231,
+    "p_loss": 0.0514,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.7017
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.787,
+    "p_fail": 0.0547,
+    "p_loss": 0.0154,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.4409
+   }
+  },
+  "compute_s": 17.67
+ },
+ {
+  "id": "S508",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.005407824933085739,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.627,
+   "p_fail": 0.0052,
+   "p_loss": 0.0044,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.002
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.43,
+    "p_fail": 0.0277,
+    "p_loss": 0.0156,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0324
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.976,
+    "p_fail": 0.0067,
+    "p_loss": 0.0052,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0015
+   }
+  },
+  "compute_s": 19.28
+ },
+ {
+  "id": "S509",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.0031912411473882267,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.646,
+   "p_fail": 0.0097,
+   "p_loss": 0.0142,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0182
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.467,
+    "p_fail": 0.0475,
+    "p_loss": 0.0369,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.096
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.997,
+    "p_fail": 0.0127,
+    "p_loss": 0.0155,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0157
+   }
+  },
+  "compute_s": 15.38
+ },
+ {
+  "id": "S510",
+  "policy": "bk v1",
+  "delta": 0.1,
+  "s14_min": 0.12,
+  "lam_per_s": 0.004428440720155734,
+  "decision": "continue",
+  "action": {
+   "shares": [
+    0.12,
+    0.44,
+    0.44
+   ],
+   "weights_M1_M6": [
+    3.667,
+    1.0,
+    1.0,
+    3.667,
+    1.0,
+    1.0
+   ],
+   "d1_at_landing_pred": 2.546,
+   "p_fail": 0.0358,
+   "p_loss": 0.0274,
+   "motor_limits_ok": true,
+   "tree_p_fail": 0.0029
+  },
+  "trust_region_binding": true,
+  "trees_disagree": false,
+  "reference": {
+   "no_action": {
+    "shares": [
+     0.3333,
+     0.3333,
+     0.3333
+    ],
+    "weights_M1_M6": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 4.255,
+    "p_fail": 0.0947,
+    "p_loss": 0.0709,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0169
+   },
+   "rule_4to1": {
+    "shares": [
+     0.1667,
+     0.4167,
+     0.4167
+    ],
+    "weights_M1_M6": [
+     2.5,
+     1.0,
+     1.0,
+     2.5,
+     1.0,
+     1.0
+    ],
+    "d1_at_landing_pred": 2.876,
+    "p_fail": 0.0407,
+    "p_loss": 0.0301,
+    "motor_limits_ok": true,
+    "tree_p_fail": 0.0028
+   }
+  },
+  "compute_s": 11.92
+ }
+]
