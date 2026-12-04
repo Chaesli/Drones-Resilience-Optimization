@@ -1,0 +1,4 @@
+# Extra packages for bk/ and notebooks/bk_*.ipynb, on top of the repo's requirements.txt
+scikit-learn>=1.5
+# CPU build is enough: pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.6
